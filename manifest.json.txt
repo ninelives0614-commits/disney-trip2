@@ -1,0 +1,23 @@
+{
+  "name": "Disney Christmas Trip 2026",
+  "short_name": "DisneyTrip",
+  "description": "12月クリスマス ディズニー旅行",
+  "start_url": "./index.html",
+  "scope": "./",
+  "display": "standalone",
+  "orientation": "portrait",
+  "theme_color": "#132448",
+  "background_color": "#f7f5f1",
+  "icons": [
+    {
+      "src": "icons/icon-192.png",
+      "sizes": "192x192",
+      "type": "image/png"
+    },
+    {
+      "src": "icons/icon-512.png",
+      "sizes": "512x512",
+      "type": "image/png"
+    }
+  ]
+}
